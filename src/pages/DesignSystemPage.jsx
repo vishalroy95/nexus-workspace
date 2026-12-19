@@ -151,7 +151,7 @@ export default function DesignSystemPage() {
               </div>
               <div className="design-example-row">
                 <Button size="small" disabled>Disabled</Button>
-                <Button size="small" loading>Saving</Button>
+                <Button size="small">Saving</Button>
               </div>
             </div>
           </Card>

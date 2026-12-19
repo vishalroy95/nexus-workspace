@@ -21,7 +21,7 @@ export default function Topbar({ user, onRoleChange, onMenuClick, menuOpen }) {
         <span className="topbar__role">{roleLabel} view</span>
       </div>
       <label className="role-switcher">
-        <span>Demo role</span>
+        
         <select
           aria-label="Switch demo role"
           value={user.id}

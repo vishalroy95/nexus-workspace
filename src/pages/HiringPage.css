@@ -1,0 +1,73 @@
+.hiring-page { display: grid; gap: var(--space-6); min-width: 0; }
+.hiring-header { display: flex; align-items: flex-end; justify-content: space-between; gap: var(--space-4); }
+.hiring-header h1 { margin: 0 0 var(--space-2); color: var(--color-ink); font-size: var(--font-size-4xl); letter-spacing: -.04em; }
+.hiring-header p { margin: 0; color: var(--color-muted); font-size: var(--font-size-md); }
+.hiring-summary { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--space-3); }
+.hiring-summary-card { min-width: 0; }
+.hiring-summary-card .ui-card__content { margin-top: var(--space-3); }
+.hiring-summary-card__content { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; column-gap: var(--space-3); row-gap: var(--space-1); min-width: 0; }
+.hiring-summary-card__icon { display: grid; width: 2.25rem; height: 2.25rem; grid-row: span 2; place-items: center; border-radius: var(--radius-sm); }
+.hiring-summary-card__icon--blue { color: var(--color-primary); background: var(--color-primary-soft); }
+.hiring-summary-card__icon--teal { color: var(--color-accent); background: var(--color-accent-soft); }
+.hiring-summary-card__icon--amber { color: var(--color-warning); background: var(--color-warning-soft); }
+.hiring-summary-card__icon--purple { color: var(--color-info); background: var(--color-info-soft); }
+.hiring-summary-card__icon--green { color: var(--color-success); background: var(--color-success-soft); }
+.hiring-summary-card__content strong { min-width: 0; color: var(--color-ink); font-size: var(--font-size-2xl); font-weight: var(--font-weight-semibold); line-height: var(--line-height-tight); font-variant-numeric: tabular-nums; }
+.hiring-summary-card__content > span:last-child { grid-column: 2; color: var(--color-muted); font-size: var(--font-size-2xs); line-height: var(--line-height-normal); }
+.hiring-filter-card .ui-card__content { margin-top: var(--space-4); }
+.hiring-filter-controls { display: grid; grid-template-columns: minmax(14rem, 1.4fr) minmax(12rem, .8fr) minmax(14rem, 1fr) auto; align-items: end; gap: var(--space-3); }
+.hiring-select-field { display: grid; gap: var(--space-2); color: var(--color-secondary); font-size: var(--font-size-sm); font-weight: var(--font-weight-semibold); }
+.hiring-select-field select { width: 100%; min-height: 2.625rem; padding: 0 var(--space-3); border: var(--border-width-thin) solid var(--color-border-strong); border-radius: var(--radius-sm); color: var(--color-ink); background: var(--color-surface); font-weight: var(--font-weight-regular); }
+.hiring-select-field select:focus-visible { outline: var(--focus-outline); outline-offset: var(--space-1); }
+.hiring-filter-controls > .ui-button { min-height: 2.625rem; }
+.hiring-attention { min-width: 0; }
+.hiring-pipeline { display: grid; gap: var(--space-3); min-width: 0; }
+.hiring-results__heading { display: flex; align-items: baseline; justify-content: space-between; gap: var(--space-3); }
+.hiring-results__heading h2 { margin: 0; color: var(--color-ink); font-size: var(--font-size-xl); font-weight: var(--font-weight-semibold); }
+.hiring-results__heading > span { color: var(--color-muted); font-size: var(--font-size-xs); }
+.hiring-stage-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-4); align-items: start; }
+.hiring-stage { display: grid; min-width: 0; gap: var(--space-3); padding: var(--space-3); border: var(--border-width-thin) solid var(--color-border); border-radius: var(--radius-md); background: var(--color-surface-subtle); }
+.hiring-stage__header { display: flex; align-items: center; justify-content: space-between; gap: var(--space-2); }
+.hiring-stage__header h3 { margin: 0; min-width: 0; }
+.hiring-stage__header > span { display: grid; min-width: 1.625rem; height: 1.625rem; place-items: center; border-radius: var(--radius-pill); color: var(--color-muted); background: var(--color-surface); font-size: var(--font-size-xs); font-weight: var(--font-weight-semibold); }
+.hiring-stage__cards { display: grid; gap: var(--space-3); }
+.hiring-candidate-card { min-width: 0; box-shadow: var(--shadow-xs); }
+.hiring-candidate-card--attention { border-color: var(--color-warning); }
+.hiring-candidate-card .ui-card__header { align-items: flex-start; }
+.hiring-candidate-card .ui-card__header > div:first-child { min-width: 0; }
+.hiring-candidate-card .ui-card__title { overflow-wrap: anywhere; }
+.hiring-candidate-card .ui-card__action { flex: 0 0 auto; }
+.hiring-candidate-card .ui-card__content { margin-top: var(--space-3); }
+.hiring-candidate-card__body { display: grid; gap: var(--space-3); min-width: 0; }
+.hiring-candidate-card__role { margin: 0; color: var(--color-secondary); font-size: var(--font-size-sm); font-weight: var(--font-weight-medium); }
+.hiring-candidate-card__owner, .hiring-candidate-card__date { display: flex; align-items: center; gap: var(--space-2); color: var(--color-muted); font-size: var(--font-size-xs); }
+.hiring-candidate-card__owner svg, .hiring-candidate-card__date svg { flex: 0 0 auto; }
+.hiring-candidate-card__next { display: grid; gap: var(--space-1); padding-top: var(--space-3); border-top: var(--border-width-thin) solid var(--color-border); }
+.hiring-candidate-card__label { color: var(--color-subtle); font-size: var(--font-size-2xs); font-weight: var(--font-weight-semibold); text-transform: uppercase; letter-spacing: .035em; }
+.hiring-candidate-card__next p, .hiring-candidate-card__attention { margin: 0; color: var(--color-ink); font-size: var(--font-size-xs); line-height: var(--line-height-normal); overflow-wrap: anywhere; }
+.hiring-candidate-card__attention { padding: var(--space-2) var(--space-3); border-radius: var(--radius-sm); color: var(--color-warning); background: var(--color-warning-soft); }
+.hiring-candidate-card__date--overdue { color: var(--color-danger); font-weight: var(--font-weight-semibold); }
+
+@media (max-width: 1200px) {
+  .hiring-summary { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .hiring-filter-controls { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 800px) {
+  .hiring-stage-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 720px) {
+  .hiring-page { gap: var(--space-4); }
+  .hiring-header { align-items: flex-start; flex-direction: column; }
+  .hiring-header h1 { font-size: var(--font-size-3xl); }
+}
+@media (max-width: 520px) {
+  .hiring-summary { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-2); }
+  .hiring-summary-card { padding: var(--space-3); }
+  .hiring-summary-card .ui-card__title { font-size: var(--font-size-sm); }
+  .hiring-summary-card__content { grid-template-columns: minmax(0, 1fr); }
+  .hiring-summary-card__icon { display: none; }
+  .hiring-summary-card__content > span:last-child { grid-column: 1; }
+  .hiring-summary-card__content strong { font-size: var(--font-size-xl); }
+  .hiring-filter-controls { grid-template-columns: minmax(0, 1fr); }
+  .hiring-stage-grid { grid-template-columns: minmax(0, 1fr); }
+}
